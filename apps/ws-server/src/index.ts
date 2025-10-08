@@ -2,7 +2,7 @@ import { WebSocketServer } from "ws";
 import { client } from "@repo/db/client"
 
 const wss = new WebSocketServer({
-    port: 8080
+    port: 3002
 });
 
 wss.on("connection", async (socket) => {
